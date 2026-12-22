@@ -280,7 +280,7 @@ export const hbmMemorySupplyChain: SupplyChainStage[] = [
           at(kla, "Wafer inspection and metrology"),
           at(amat, "E-beam inspection and review"),
           at(onto, "Metrology and inspection"),
-          at({ name: "Hitachi High-Tech", hq: "Japan" }, "CD-SEM metrology"),
+          at({ name: "Hitachi High-Tech", ticker: "6501.T", hq: "Japan" }, "CD-SEM metrology"),
         ],
       },
     ],
