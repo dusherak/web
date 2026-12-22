@@ -30,12 +30,12 @@ export function CompanyGrid({ companies }: { companies: Company[] }) {
             <div className="flex items-baseline justify-between gap-3">
               <p className="truncate text-[15px] text-white">{c.name}</p>
               <p className="shrink-0 font-mono text-[11px] tracking-[0.12em] text-gold">
-                {c.ticker ?? <span className="text-white/30">PRIVATE</span>}
+                {c.ticker ?? <span className="text-white/50">PRIVATE</span>}
               </p>
             </div>
             <p className="mt-1 text-sm leading-snug text-white/50">{c.role}</p>
             {c.hq && (
-              <p className="mt-2 text-[11px] tracking-[0.14em] text-white/30 uppercase">{c.hq}</p>
+              <p className="mt-2 text-[11px] tracking-[0.14em] text-white/50 uppercase">{c.hq}</p>
             )}
           </div>
         </motion.li>

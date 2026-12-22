@@ -72,7 +72,7 @@ export function ProductCard({
 
       <div className="flex flex-1 items-start justify-between gap-4 border-t border-white/[0.06] p-6">
         <div className="min-w-0">
-          <p className="font-mono text-[11px] tracking-[0.2em] text-white/35">
+          <p className="font-mono text-[11px] tracking-[0.2em] text-white/50">
             {String(index + 1).padStart(2, "0")}
           </p>
           <h2
@@ -83,7 +83,7 @@ export function ProductCard({
           >
             {product.name}
           </h2>
-          <p className="mt-1.5 text-sm leading-relaxed text-white/45">{product.tagline}</p>
+          <p className="mt-1.5 text-sm leading-relaxed text-white/50">{product.tagline}</p>
         </div>
         {available && (
           <span className="mt-6 grid size-9 shrink-0 place-items-center rounded-full border border-white/10 text-white/60 transition-all duration-500 group-hover:border-gold/60 group-hover:bg-gold group-hover:text-black">

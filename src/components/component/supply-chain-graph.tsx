@@ -161,7 +161,7 @@ export function SupplyChainGraph({
               <p className="text-[15px] text-white/85">
                 How {component.name} gets made: {nodes.length} steps across {stages.length} stages.
               </p>
-              <p className="mt-1 text-sm text-white/45">
+              <p className="mt-1 text-sm text-white/50">
                 Hover a step to trace everything that feeds it and everything it feeds. Click to open it.
               </p>
             </div>
@@ -170,7 +170,7 @@ export function SupplyChainGraph({
       </div>
 
       {scrolls && (
-        <p className="flex items-center gap-2 text-xs text-white/40">
+        <p className="flex items-center gap-2 text-xs text-white/50">
           <MoveHorizontal className="size-3.5" /> Scroll sideways to see the whole chain
         </p>
       )}
@@ -266,7 +266,7 @@ export function SupplyChainGraph({
                   )}
                 >
                   <span className="line-clamp-2 text-[12.5px] leading-[1.2] text-white/90">{n.shortName ?? n.name}</span>
-                  <span className="flex items-center justify-between font-mono text-[9.5px] tracking-[0.1em] text-white/35">
+                  <span className="flex items-center justify-between font-mono text-[9.5px] tracking-[0.1em] text-white/50">
                     {isSink ? <span className="text-gold">AI CHIP</span> : <span>{n.companies.length} COS</span>}
                     <ArrowUpRight className="size-3 opacity-60" />
                   </span>
@@ -300,7 +300,7 @@ export function SupplyChainGraph({
           href={componentHref(productId, feedsInto.id)}
           className="group mx-auto flex w-fit items-center gap-3 text-sm text-white/55 transition-colors hover:text-white"
         >
-          <span className="text-[11px] tracking-[0.2em] text-white/35 uppercase">Next in the chain</span>
+          <span className="text-[11px] tracking-[0.2em] text-white/50 uppercase">Next in the chain</span>
           <span className="text-white/80 transition-colors group-hover:text-gold">{feedsInto.name}</span>
           <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-0.5" />
         </Link>
@@ -317,7 +317,7 @@ function InfoNode({ node, inputs, feeds }: { node: GraphNode; inputs: number; fe
       <div className="min-w-0">
         <p className="text-[11px] tracking-[0.2em] uppercase" style={{ color: stageColor(node.stageIndex) }}>
           {node.stage.label}
-          <span className="text-white/30">
+          <span className="text-white/50">
             {" "}
             · {inputs} {inputs === 1 ? "input" : "inputs"} · feeds {feeds}
           </span>
@@ -325,7 +325,7 @@ function InfoNode({ node, inputs, feeds }: { node: GraphNode; inputs: number; fe
         <p className="mt-1 text-[15px] text-white">{node.name}</p>
         <p className="mt-1 text-sm text-white/50">{node.summary}</p>
       </div>
-      <p className="shrink-0 text-xs leading-relaxed text-white/40 md:max-w-xs md:text-right">
+      <p className="shrink-0 text-xs leading-relaxed text-white/50 md:max-w-xs md:text-right">
         {names.join(" · ")}
         {more > 0 && ` · +${more} more`}
       </p>

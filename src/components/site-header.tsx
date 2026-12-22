@@ -26,7 +26,7 @@ export function SiteHeader() {
         </Link>
 
         <nav aria-label="Breadcrumb" className="pointer-events-auto min-w-0">
-          <ol className="flex items-center gap-2 text-[13px] text-white/45">
+          <ol className="flex items-center gap-2 text-[13px] text-white/50">
             <AnimatePresence initial={false} mode="popLayout">
               {crumbs.map((c) => (
                 <motion.li

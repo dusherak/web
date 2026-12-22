@@ -25,7 +25,7 @@ export function HomeHero({ productCount, liveCount }: { productCount: number; li
         >
           Physical AI,
           <br />
-          <span className="text-white/40">taken apart.</span>
+          <span className="text-white/50">taken apart.</span>
         </motion.h1>
         <motion.p variants={fadeUp} className="mt-7 text-lg text-white/55 md:text-xl">
           Explore the physical AI economy
@@ -37,13 +37,13 @@ export function HomeHero({ productCount, liveCount }: { productCount: number; li
         className="flex gap-10 border-t border-white/10 pt-5 text-sm md:border-t-0 md:border-l md:pt-0 md:pl-8"
       >
         <div>
-          <dt className="text-white/40">Products</dt>
+          <dt className="text-white/50">Products</dt>
           <dd className="mt-1 font-mono text-2xl font-light text-white tabular-nums">
             {String(productCount).padStart(2, "0")}
           </dd>
         </div>
         <div>
-          <dt className="text-white/40">Live</dt>
+          <dt className="text-white/50">Live</dt>
           <dd className="mt-1 font-mono text-2xl font-light text-gold tabular-nums">
             {String(liveCount).padStart(2, "0")}
           </dd>
