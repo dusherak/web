@@ -1,8 +1,11 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import type { Company } from "@/data/products";
+import { companySlug } from "@/lib/companies";
 import { EASE_OUT } from "@/lib/motion";
+import { companyHref } from "@/lib/routes";
 
 export function CompanyGrid({ companies }: { companies: Company[] }) {
   return (
@@ -28,7 +31,12 @@ export function CompanyGrid({ companies }: { companies: Company[] }) {
           </span>
           <div className="min-w-0 flex-1">
             <div className="flex items-baseline justify-between gap-3">
-              <p className="truncate text-[15px] text-white">{c.name}</p>
+              <Link
+                href={companyHref(companySlug(c.name))}
+                className="truncate text-[15px] text-white underline-offset-4 hover:underline"
+              >
+                {c.name}
+              </Link>
               <p className="shrink-0 font-mono text-[11px] tracking-[0.12em] text-gold">
                 {c.ticker ?? <span className="text-white/50">PRIVATE</span>}
               </p>

@@ -51,6 +51,14 @@ export function SiteHeader() {
             </AnimatePresence>
           </ol>
         </nav>
+
+        <Link
+          href="/companies"
+          aria-current={pathname === "/companies" ? "page" : undefined}
+          className="pointer-events-auto ml-auto shrink-0 text-[13px] text-white/60 transition-colors hover:text-white aria-[current=page]:text-white"
+        >
+          Companies
+        </Link>
       </div>
     </header>
   );
