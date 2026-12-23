@@ -72,7 +72,7 @@ export function ComponentLanding({
             <div className="absolute inset-[12%]">
               <Media src={component.image} alt={component.name} priority sizes="(min-width: 768px) 420px, 90vw" />
             </div>
-            <span className="absolute top-5 left-5 font-mono text-[11px] tracking-[0.2em] text-white/35">
+            <span className="absolute top-5 left-5 font-mono text-[11px] tracking-[0.2em] text-white/50">
               {pad(content.index + 1)} / {pad(content.total)}
             </span>
           </motion.div>
@@ -102,7 +102,7 @@ export function ComponentLanding({
                   ["Companies", content.stats.companies],
                 ].map(([label, value]) => (
                   <div key={label}>
-                    <dt className="text-[11px] tracking-[0.2em] text-white/35 uppercase">{label}</dt>
+                    <dt className="text-[11px] tracking-[0.2em] text-white/50 uppercase">{label}</dt>
                     <dd className="mt-1 text-2xl font-light text-white">{value}</dd>
                   </div>
                 ))}
@@ -144,7 +144,7 @@ export function ComponentLanding({
                 href={componentHref(product.id, content.prev.id)}
                 className="group inline-flex flex-col gap-1"
               >
-                <span className="flex items-center gap-2 text-xs tracking-[0.18em] text-white/35 uppercase">
+                <span className="flex items-center gap-2 text-xs tracking-[0.18em] text-white/50 uppercase">
                   <ArrowLeft className="size-3.5 transition-transform group-hover:-translate-x-0.5" /> Previous
                 </span>
                 <span className="text-white/80 transition-colors group-hover:text-gold">{content.prev.name}</span>
@@ -157,7 +157,7 @@ export function ComponentLanding({
                 href={componentHref(product.id, content.next.id)}
                 className="group inline-flex flex-col items-end gap-1"
               >
-                <span className="flex items-center gap-2 text-xs tracking-[0.18em] text-white/35 uppercase">
+                <span className="flex items-center gap-2 text-xs tracking-[0.18em] text-white/50 uppercase">
                   Next <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
                 </span>
                 <span className="text-white/80 transition-colors group-hover:text-gold">{content.next.name}</span>
@@ -246,7 +246,7 @@ function TabbedBody({ product, component, content }: BodyProps) {
                 onClick={() => select(t.id)}
                 className={cn(
                   "relative py-4 text-[15px] transition-colors",
-                  selected ? "text-white" : "text-white/45 hover:text-white/80",
+                  selected ? "text-white" : "text-white/50 hover:text-white/80",
                 )}
               >
                 {t.label}

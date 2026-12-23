@@ -6,6 +6,8 @@ export const productSceneBHref = (productId: string) => `/product/${productId}#$
 export const componentHref = (productId: string, componentId: string) =>
   `/product/${productId}/component/${componentId}`;
 
+export const companyHref = (slug: string) => `/companies#${slug}`;
+
 /** Anchor of the supply-chain tree on a component page. */
 export const SUPPLY_CHAIN_HASH = "supply-chain";
 export const stageAnchor = (stageId: string) => `stage-${stageId}`;

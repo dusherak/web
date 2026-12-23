@@ -32,7 +32,7 @@ export function ComingSoon({ product }: { product: Product }) {
         <motion.h1 variants={fadeUp} className="mt-5 text-4xl font-light tracking-tight text-white">
           {product.name}
         </motion.h1>
-        <motion.p variants={fadeUp} className="mt-3 text-white/45">
+        <motion.p variants={fadeUp} className="mt-3 text-white/50">
           {product.tagline}
         </motion.p>
         <motion.div variants={fadeUp}>

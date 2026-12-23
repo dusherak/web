@@ -58,7 +58,7 @@ export function ComponentOverview({
               <motion.div key={f.label} variants={rise} className="bg-[#070707] p-5">
                 <dt className="sr-only">{f.label}</dt>
                 <dd className="text-3xl font-light tracking-tight text-white">{f.value}</dd>
-                <dd className="mt-2 text-xs leading-snug text-white/45">{f.label}</dd>
+                <dd className="mt-2 text-xs leading-snug text-white/50">{f.label}</dd>
               </motion.div>
             ))}
           </motion.dl>
@@ -99,12 +99,12 @@ export function ComponentOverview({
                 g.current ? "border-gold/60 bg-gold/[0.06]" : "border-white/[0.08] bg-white/[0.015]",
               )}
             >
-              <p className={cn("font-mono text-[11px] tracking-[0.14em]", g.current ? "text-gold" : "text-white/35")}>
+              <p className={cn("font-mono text-[11px] tracking-[0.14em]", g.current ? "text-gold" : "text-white/50")}>
                 {g.year}
                 {g.current && " · NOW"}
               </p>
               <p className="mt-2 text-lg font-light text-white">{g.name}</p>
-              <p className="mt-2 text-xs leading-snug text-white/45">{g.detail}</p>
+              <p className="mt-2 text-xs leading-snug text-white/50">{g.detail}</p>
             </motion.li>
           ))}
         </motion.ol>
@@ -121,7 +121,7 @@ export function ComponentOverview({
               {m.share && (
                 <div className="mt-5">
                   <div className="flex items-baseline justify-between">
-                    <span className="text-[11px] tracking-[0.18em] text-white/35 uppercase">Market share</span>
+                    <span className="text-[11px] tracking-[0.18em] text-white/50 uppercase">Market share</span>
                     <span className="text-2xl font-light text-white">{m.share}</span>
                   </div>
                   <div className="mt-2 h-1 overflow-hidden rounded-full bg-white/[0.06]">
@@ -141,7 +141,7 @@ export function ComponentOverview({
           ))}
         </motion.ul>
         {overview.shareSource && (
-          <p className="mt-4 text-xs text-white/35">
+          <p className="mt-4 text-xs text-white/50">
             Share source:{" "}
             <a href={overview.shareSource.url} target="_blank" rel="noopener noreferrer" className="underline decoration-white/20 underline-offset-2 hover:text-white/70">
               {overview.shareSource.label}
@@ -151,7 +151,7 @@ export function ComponentOverview({
       </Section>
 
       <Section index={++n} title="Recent news">
-        <p className="-mt-6 mb-8 text-xs tracking-[0.14em] text-white/35 uppercase md:-mt-8">
+        <p className="-mt-6 mb-8 text-xs tracking-[0.14em] text-white/50 uppercase md:-mt-8">
           As of {formatDate(overview.newsAsOf)}
         </p>
         <motion.ul {...list(0.06)} className="divide-y divide-white/[0.06] border-y border-white/[0.06]">
@@ -163,7 +163,7 @@ export function ComponentOverview({
                 rel="noopener noreferrer"
                 className="group grid gap-2 py-6 transition-colors md:grid-cols-[9rem_minmax(0,1fr)_auto] md:gap-8"
               >
-                <div className="text-xs text-white/40">
+                <div className="text-xs text-white/50">
                   <p className="font-mono tracking-[0.08em] text-white/60">{formatDate(item.date)}</p>
                   <p className="mt-1">{item.source}</p>
                 </div>

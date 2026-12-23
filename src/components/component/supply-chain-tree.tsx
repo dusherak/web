@@ -56,9 +56,9 @@ export function PendingSupplyChain({ component }: { component: ProductComponent 
           <li key={label} className="relative pt-8 pl-9 md:pl-14">
             <StageDot muted />
             <div className="flex flex-wrap items-baseline gap-x-4 gap-y-2">
-              <span className="font-mono text-[11px] tracking-[0.2em] text-white/25">{pad(i + 1)}</span>
-              <span className="text-lg font-light text-white/40">{label}</span>
-              <span className="rounded-full border border-dashed border-white/15 px-3 py-1 text-[11px] tracking-[0.14em] text-white/35 uppercase">
+              <span className="font-mono text-[11px] tracking-[0.2em] text-white/50">{pad(i + 1)}</span>
+              <span className="text-lg font-light text-white/50">{label}</span>
+              <span className="rounded-full border border-dashed border-white/15 px-3 py-1 text-[11px] tracking-[0.14em] text-white/50 uppercase">
                 Mapping in progress
               </span>
             </div>
@@ -138,10 +138,10 @@ function Stage({
       <div className="grid gap-5 lg:grid-cols-[minmax(0,15rem)_minmax(0,1fr)] lg:gap-10">
         <motion.header variants={item} className="lg:pt-0.5">
           <p className="font-mono text-[11px] tracking-[0.2em] text-gold">
-            {pad(index + 1)} <span className="text-white/30">· {stage.nodes.length} inputs</span>
+            {pad(index + 1)} <span className="text-white/50">· {stage.nodes.length} inputs</span>
           </p>
           <h3 className="mt-2 text-xl font-light tracking-tight text-white md:text-2xl">{stage.label}</h3>
-          <p className="mt-2 text-sm leading-relaxed text-white/45">{stage.summary}</p>
+          <p className="mt-2 text-sm leading-relaxed text-white/50">{stage.summary}</p>
           {stage.callout && (
             <p className="mt-3 inline-flex items-center gap-2 rounded-full border border-gold/50 bg-gold/[0.08] px-3 py-1 text-[11px] tracking-[0.14em] text-gold uppercase">
               <span aria-hidden className="size-1.5 rounded-full bg-gold" />
@@ -181,11 +181,11 @@ function NodeRow({ node, href }: { node: SupplyChainNode; href: string }) {
       >
         <div className="min-w-0 flex-1">
           <p className="text-[15px] text-white/90 transition-colors group-hover:text-white">{node.name}</p>
-          <p className="mt-0.5 text-sm leading-snug text-white/45">{node.summary}</p>
-          <p className="mt-2 truncate text-xs text-white/30">{names.join(" · ")}</p>
+          <p className="mt-0.5 text-sm leading-snug text-white/50">{node.summary}</p>
+          <p className="mt-2 truncate text-xs text-white/50">{names.join(" · ")}</p>
         </div>
         <div className="flex shrink-0 items-center gap-3">
-          <span className="hidden rounded-full border border-white/10 px-2.5 py-1 font-mono text-[10px] tracking-[0.12em] text-white/45 transition-colors group-hover:border-gold/40 group-hover:text-gold sm:inline">
+          <span className="hidden rounded-full border border-white/10 px-2.5 py-1 font-mono text-[10px] tracking-[0.12em] text-white/50 transition-colors group-hover:border-gold/40 group-hover:text-gold sm:inline">
             {node.companies.length} COS
           </span>
           <ArrowUpRight className="size-4 text-white/30 transition-[color,transform] duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-gold" />
@@ -209,7 +209,7 @@ function Handoff({ productId, target }: { productId: string; target: ProductComp
         href={componentHref(productId, target.id)}
         className="group inline-flex items-center gap-3 text-sm text-white/55 transition-colors hover:text-white"
       >
-        <span className="text-[11px] tracking-[0.2em] text-white/35 uppercase">Next in the chain</span>
+        <span className="text-[11px] tracking-[0.2em] text-white/50 uppercase">Next in the chain</span>
         <span className="text-white/80 transition-colors group-hover:text-gold">{target.name}</span>
         <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-0.5" />
       </Link>

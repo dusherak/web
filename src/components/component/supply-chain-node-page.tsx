@@ -96,10 +96,10 @@ export function SupplyChainNodePage({
                         "flex items-center gap-2 rounded-full border px-3 py-1.5 text-xs transition-colors",
                         current
                           ? "border-gold/70 bg-gold/[0.08] text-white"
-                          : "border-white/10 text-white/45 hover:border-white/25 hover:text-white/80",
+                          : "border-white/10 text-white/50 hover:border-white/25 hover:text-white/80",
                       )}
                     >
-                      <span className={cn("font-mono text-[10px]", current ? "text-gold" : "text-white/30")}>
+                      <span className={cn("font-mono text-[10px]", current ? "text-gold" : "text-white/50")}>
                         {pad(i + 1)}
                       </span>
                       {s.label}
@@ -136,7 +136,7 @@ export function SupplyChainNodePage({
                     >
                       <div>
                         <p className="text-[15px] text-white/90 group-hover:text-white">{s.name}</p>
-                        <p className="mt-1 text-sm leading-snug text-white/45">{s.summary}</p>
+                        <p className="mt-1 text-sm leading-snug text-white/50">{s.summary}</p>
                       </div>
                       <ArrowUpRight className="mt-0.5 size-4 shrink-0 text-white/30 transition-colors group-hover:text-gold" />
                     </Link>
@@ -158,7 +158,7 @@ export function SupplyChainNodePage({
           <div>
             {prev && (
               <Link href={nodeHref(prev.id)} className="group inline-flex flex-col gap-1">
-                <span className="flex items-center gap-2 text-xs tracking-[0.18em] text-white/35 uppercase">
+                <span className="flex items-center gap-2 text-xs tracking-[0.18em] text-white/50 uppercase">
                   <ArrowLeft className="size-3.5 transition-transform group-hover:-translate-x-0.5" /> Previous
                 </span>
                 <span className="text-white/80 transition-colors group-hover:text-gold">{prev.name}</span>
@@ -168,7 +168,7 @@ export function SupplyChainNodePage({
           <div className="text-right">
             {next && (
               <Link href={nodeHref(next.id)} className="group inline-flex flex-col items-end gap-1">
-                <span className="flex items-center gap-2 text-xs tracking-[0.18em] text-white/35 uppercase">
+                <span className="flex items-center gap-2 text-xs tracking-[0.18em] text-white/50 uppercase">
                   Next <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
                 </span>
                 <span className="text-white/80 transition-colors group-hover:text-gold">{next.name}</span>
@@ -197,11 +197,11 @@ function FlowList({
   const stageOf = (id: string) => stages.find((s) => s.nodes.some((n) => n.id === id));
   return (
     <div>
-      <p className="mb-4 text-[11px] tracking-[0.2em] text-white/40 uppercase">
-        {title} <span className="text-white/25">· {nodes.length}</span>
+      <p className="mb-4 text-[11px] tracking-[0.2em] text-white/50 uppercase">
+        {title} <span className="text-white/50">· {nodes.length}</span>
       </p>
       {nodes.length === 0 ? (
-        <p className="text-sm text-white/40">{empty}</p>
+        <p className="text-sm text-white/50">{empty}</p>
       ) : (
         <ul className="space-y-2.5">
           {nodes.map((n) => (
@@ -212,7 +212,7 @@ function FlowList({
               >
                 <div className="min-w-0">
                   <p className="text-[15px] text-white/90 group-hover:text-white">{n.name}</p>
-                  <p className="mt-0.5 text-xs text-white/40">{stageOf(n.id)?.label}</p>
+                  <p className="mt-0.5 text-xs text-white/50">{stageOf(n.id)?.label}</p>
                 </div>
                 <ArrowUpRight className="size-4 shrink-0 text-white/30 transition-colors group-hover:text-gold" />
               </Link>

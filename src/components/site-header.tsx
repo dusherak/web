@@ -26,7 +26,7 @@ export function SiteHeader() {
         </Link>
 
         <nav aria-label="Breadcrumb" className="pointer-events-auto min-w-0">
-          <ol className="flex items-center gap-2 text-[13px] text-white/45">
+          <ol className="flex items-center gap-2 text-[13px] text-white/50">
             <AnimatePresence initial={false} mode="popLayout">
               {crumbs.map((c) => (
                 <motion.li
@@ -51,6 +51,14 @@ export function SiteHeader() {
             </AnimatePresence>
           </ol>
         </nav>
+
+        <Link
+          href="/companies"
+          aria-current={pathname === "/companies" ? "page" : undefined}
+          className="pointer-events-auto ml-auto shrink-0 text-[13px] text-white/60 transition-colors hover:text-white aria-[current=page]:text-white"
+        >
+          Companies
+        </Link>
       </div>
     </header>
   );

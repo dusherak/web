@@ -223,7 +223,7 @@ function RingCard({
               {component.name}
             </span>
             {!compact && (
-              <span className="font-mono text-[10px] text-white/30 transition-colors group-hover:text-gold">
+              <span className="font-mono text-[10px] text-white/50 transition-colors group-hover:text-gold">
                 {String(index + 1).padStart(2, "0")}
               </span>
             )}

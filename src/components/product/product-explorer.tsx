@@ -48,6 +48,13 @@ export function ProductExplorer({ product }: { product: Product }) {
 
   return (
     <main>
+      {/* The component cards can't be focused until they're scrolled into view, so give keyboards a way there. */}
+      <a
+        href={`#${SCENE_B_HASH}`}
+        className="sr-only focus:not-sr-only focus:fixed focus:top-20 focus:left-5 focus:z-[70] focus:rounded-md focus:bg-gold focus:px-4 focus:py-2 focus:text-sm focus:text-black"
+      >
+        Skip to components
+      </a>
       <div ref={trackRef} className="relative h-[320svh]">
         {/* Anchor at the scroll position where progress === 1 */}
         <span
